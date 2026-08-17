@@ -1,0 +1,27 @@
+{
+  "users": [],
+  "posts": [
+    {
+      "id": "sample-1",
+      "userId": "system",
+      "author": "SoulShelf",
+      "title": "A Quiet Beginning",
+      "category": "Nisadas",
+      "summary": "A tiny reminder that healing can begin quietly.",
+      "content": "Some chapters do not begin with noise.\nThey begin when you choose yourself again.",
+      "image": "",
+      "createdAt": "2026-08-17T12:00:00.000Z"
+    },
+    {
+      "id": "sample-2",
+      "userId": "system",
+      "author": "SoulShelf",
+      "title": "Colors After Rain",
+      "category": "Paintings",
+      "summary": "A visual journal idea inspired by soft colors after difficult days.",
+      "content": "Use this space to describe the meaning, technique, materials, or story behind your artwork.",
+      "image": "",
+      "createdAt": "2026-08-17T13:00:00.000Z"
+    }
+  ]
+}
